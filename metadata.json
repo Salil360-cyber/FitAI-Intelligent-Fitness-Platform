@@ -1,0 +1,6 @@
+{
+  "name": "FITAI - Intelligent Personal Fitness & Wellness Platform",
+  "description": "Adaptive AI coaching, personalized workout planning, smart nutrition guidance, and progressive habit tracking for high-performance health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
