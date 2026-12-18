@@ -8,6 +8,8 @@
 [![Tests](https://img.shields.io/badge/Tests-75%2F75%20Passing-brightgreen.svg?logo=vitest)](https://vitest.dev/)
 [![Build](https://img.shields.io/badge/Build-Passing-brightgreen.svg)]()
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, tests and documentation. Author: Salil Gokhale.
+
 > **FITAI** is a full-stack, sports-science grounded fitness engineering platform designed to deliver athletic conditioning calibrated to a user's biology, real performance telemetry, and daily recovery status.
 
 ---
@@ -122,7 +124,7 @@ Duration:    2.94s
 - **Frontend**: React 19, TypeScript 5.6, Vite 6, Tailwind CSS 4, Lucide React icons
 - **Backend / API**: Node.js, Express, tsx
 - **AI / LLM SDK**: `@google/genai` (Google Gemini 3.8 Flash)
-- **Testing**: Vitest, `@testing-library/react`
+- **Testing**: Vitest
 - **State & Storage**: React Context API, LocalStorage persistence
 
 ---
@@ -135,6 +137,7 @@ git clone https://github.com/<your-username>/fitai.git
 cd fitai
 npm install
 ```
+*(A small `.npmrc` file in the repo sets `legacy-peer-deps=true`, so a plain `npm install` works.)*
 
 ### 2. Configure Environment
 ```bash
